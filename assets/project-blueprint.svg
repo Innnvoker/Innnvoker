@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img">
+<title>精选项目</title>
+<desc>示例项目 A 为文件整理工具，示例项目 B 为界面组件库。</desc>
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+<path d="M20 0H0V20" fill="none" stroke="#3f83a7" stroke-width=".65" opacity=".46"/>
+</pattern>
+<pattern id="major" width="100" height="100" patternUnits="userSpaceOnUse">
+<path d="M100 0H0V100" fill="none" stroke="#6badce" stroke-width=".9" opacity=".28"/>
+</pattern>
+</defs>
+<rect width="100%" height="100%" fill="#07314e"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<rect width="100%" height="100%" fill="url(#major)"/>
+<rect x="12" y="12" width="896" height="256" fill="none" stroke="#80b4cc" stroke-width="1"/>
+<text x="30" y="41" fill="#9bd8f2" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="400" letter-spacing="1.2">WORK / COMPONENTS</text>
+<text x="817" y="41" fill="#9bd8f2" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="400" letter-spacing="1.2">DWG / 02</text>
+<path d="M12 55 L908 55" fill="none" stroke="#5f9fbd" />
+<text x="30" y="104" fill="#ecf8ff" font-size="36" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="700" letter-spacing="0">精选项目</text>
+<g transform="translate(32 128) scale(1)">
+<g transform="translate(0 0) scale(0.72)">
+<g fill="none" stroke="#bce9fc" stroke-width="1.6" stroke-linejoin="round">
+<path d="M4 24V11h24l9 9h31v36H4z M4 28h64"/>
+<path d="M16 38h20 M16 45h31" opacity=".65"/>
+</g>
+</g>
+<text x="68" y="17" fill="#9bd8f2" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="400" letter-spacing="1.2">PART A / CLI</text>
+<text x="68" y="48" fill="#ecf8ff" font-size="26" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="700" letter-spacing="0">文件整理工具</text>
+<text x="0" y="87" fill="#ecf8ff" font-size="18" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="400" letter-spacing="0">按文件类型归档下载目录。</text>
+<text x="0" y="116" fill="#9bd8f2" font-size="16" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="400" letter-spacing="0">输出一份可复查的整理清单。</text>
+</g>
+<path d="M457 116 L457 250" fill="none" stroke="#5f9fbd" />
+<g transform="translate(486 128) scale(1)">
+<g transform="translate(0 0) scale(0.72)">
+<g fill="none" stroke="#bce9fc" stroke-width="1.6" stroke-linejoin="round">
+<rect x="4" y="10" width="65" height="47" rx="2"/>
+<path d="M4 22h65 M27 22v35"/>
+<rect x="35" y="29" width="25" height="8"/>
+<path d="M35 45h18"/>
+</g>
+</g>
+<text x="68" y="17" fill="#9bd8f2" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="400" letter-spacing="1.2">PART B / UI</text>
+<text x="68" y="48" fill="#ecf8ff" font-size="26" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="700" letter-spacing="0">界面组件库</text>
+<text x="0" y="87" fill="#ecf8ff" font-size="18" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="400" letter-spacing="0">收录按钮、表单与导航组件。</text>
+<text x="0" y="116" fill="#9bd8f2" font-size="16" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="400" letter-spacing="0">为不同项目提供可复用的界面元素。</text>
+</g>
+</svg>

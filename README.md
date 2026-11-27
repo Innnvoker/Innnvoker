@@ -1,16 +1,32 @@
-![工程蓝图：四层装配图依次标出简介、两个示例项目和近况。](./assets/profile-blueprint.svg)
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/profile-blueprint-mobile.svg">
+  <img width="100%" src="./assets/profile-blueprint.svg" alt="简介：开源工具与开发记录。本页项目与近况均为示例。">
+</picture>
+
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/project-blueprint-mobile.svg">
+  <img width="100%" src="./assets/project-blueprint.svg" alt="精选项目：文件整理工具按类型归档文件并生成清单；界面组件库提供可复用的按钮、表单和导航。">
+</picture>
+
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/now-blueprint-mobile.svg">
+  <img width="100%" src="./assets/now-blueprint.svg" alt="近况：正在整理组件示例，接下来补齐文件整理工具的使用指南。">
+</picture>
+
+<details>
+<summary>阅读项目说明与近况（文字版）</summary>
 
 ## 简介
 
-这里用来展示开源项目和开发记录。以下项目与近况均为排版示例。
+这里收录开源工具与开发记录。本页内容为示例。
 
 ## 精选项目
 
-| 编号 | 项目 | 用途 |
-| --- | --- | --- |
-| 02 | 文件整理工具 | 按文件类型归档下载目录，生成一份整理清单。 |
-| 03 | 界面组件库 | 汇集按钮、表单和导航组件，方便在不同项目中复用。 |
+- **文件整理工具** · 按文件类型归档下载目录，生成一份可复查的整理清单。
+- **界面组件库** · 提供可复用的按钮、表单和导航组件。
 
 ## 近况
 
-正在整理组件示例，并为文件整理工具补一份使用指南。
+正在整理组件示例，下一步是补齐文件整理工具的使用指南。
+
+</details>

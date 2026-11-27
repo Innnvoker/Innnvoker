@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 167" width="920" height="167" role="img">
+<title>近况</title>
+<desc>进行中：整理组件的使用示例。下一步：补齐文件整理工具的使用指南。</desc>
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+<path d="M20 0H0V20" fill="none" stroke="#3f83a7" stroke-width=".65" opacity=".46"/>
+</pattern>
+<pattern id="major" width="100" height="100" patternUnits="userSpaceOnUse">
+<path d="M100 0H0V100" fill="none" stroke="#6badce" stroke-width=".9" opacity=".28"/>
+</pattern>
+</defs>
+<rect width="100%" height="100%" fill="#07314e"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<rect width="100%" height="100%" fill="url(#major)"/>
+<rect x="12" y="12" width="896" height="143" fill="none" stroke="#80b4cc" stroke-width="1"/>
+<text x="30" y="41" fill="#9bd8f2" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="400" letter-spacing="1.2">NOW / REVISION LOG</text>
+<text x="817" y="41" fill="#9bd8f2" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="400" letter-spacing="1.2">DWG / 03</text>
+<path d="M12 55 L908 55" fill="none" stroke="#5f9fbd" />
+<text x="30" y="119" fill="#ecf8ff" font-size="36" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="700" letter-spacing="0">近况</text>
+<path d="M210 92 L210 131" fill="none" stroke="#5f9fbd" />
+<circle cx="210" cy="92" r="5" fill="#bdeaff"/>
+<circle cx="210" cy="131" r="5" fill="#07314e" stroke="#bdeaff" stroke-width="2"/>
+<text x="230" y="99" fill="#9bd8f2" font-size="17" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="700" letter-spacing="0">进行中</text>
+<text x="303" y="99" fill="#ecf8ff" font-size="20" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="400" letter-spacing="0">整理组件的使用示例。</text>
+<text x="230" y="138" fill="#9bd8f2" font-size="17" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="700" letter-spacing="0">下一步</text>
+<text x="303" y="138" fill="#ecf8ff" font-size="20" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="400" letter-spacing="0">补齐文件整理工具的使用指南。</text>
+</svg>
