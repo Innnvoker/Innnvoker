@@ -1,16 +1,16 @@
-## Hi there 👋
+![工程蓝图：四层装配图依次标出简介、两个示例项目和近况。](./assets/profile-blueprint.svg)
 
-<!--
-**Innnvoker/Innnvoker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 简介
 
-Here are some ideas to get you started:
+这里用来展示开源项目和开发记录。以下项目与近况均为排版示例。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 精选项目
+
+| 编号 | 项目 | 用途 |
+| --- | --- | --- |
+| 02 | 文件整理工具 | 按文件类型归档下载目录，生成一份整理清单。 |
+| 03 | 界面组件库 | 汇集按钮、表单和导航组件，方便在不同项目中复用。 |
+
+## 近况
+
+正在整理组件示例，并为文件整理工具补一份使用指南。
