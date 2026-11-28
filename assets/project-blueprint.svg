@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" width="920" height="247" viewBox="0 0 920 247">
 <title>InstaPose</title>
-<desc>Scene-aware pose recommendation from a collection of 247,201 photographs.</desc>
+<desc>Scene-aware pose recommendation for photography.</desc>
 <defs>
 <pattern id="fine" width="18" height="18" patternUnits="userSpaceOnUse">
 <path d="M18 0H0V18" fill="none" stroke="#257093" stroke-width=".55"/>
@@ -19,7 +19,7 @@
 <text x="30" y="126" font-family="Arial, Helvetica, sans-serif" font-size="57" letter-spacing="0" font-weight="700" fill="#e6f5fc">InstaPose</text>
 <text x="32" y="166" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="0" font-weight="400" fill="#e6f5fc">Given a photo, InstaPose finds varied pose references</text>
 <text x="32" y="193" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="0" font-weight="400" fill="#e6f5fc">from scenes like yours.</text>
-<text x="32" y="223" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">247,201 REFERENCE PHOTOGRAPHS   /   ICCV 2025 WORKSHOPS</text>
+<text x="32" y="223" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">ICCV 2025 WORKSHOPS</text>
 <g transform="translate(673 56) scale(1.15)">
 <path d="M4 8h13M4 8v13M118 8h-13M118 8v13M4 143h13M4 143v-13M118 143h-13M118 143v-13" fill="none" stroke="#5283a1" />
 <path d="M61 12v128 M9 83h105" fill="none" stroke="#5283a1" stroke-dasharray="2 4" opacity=".65"/>
