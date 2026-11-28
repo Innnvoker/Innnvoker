@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" width="920" height="242" viewBox="0 0 920 242">
-<title>InstaPose</title>
-<desc>Scene-aware pose recommendation for photography.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="920" height="230" viewBox="0 0 920 230">
+<title>Hi, I’m Innnvoker.</title>
+<desc>I work on computer vision for photography.</desc>
 <defs>
 <pattern id="fine" width="18" height="18" patternUnits="userSpaceOnUse">
 <path d="M18 0H0V18" fill="none" stroke="#257093" stroke-width=".55"/>
@@ -12,48 +12,13 @@
 <rect width="100%" height="100%" fill="#07314e"/>
 <rect width="100%" height="100%" fill="url(#fine)"/>
 <rect width="100%" height="100%" fill="url(#major)"/>
-<rect x="12" y="12" width="896" height="218" fill="none" stroke="#5283a1"/>
-<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">RESEARCH / PHOTOGRAPHY</text>
+<rect x="12" y="12" width="896" height="206" fill="none" stroke="#5283a1"/>
+<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">PROFILE / INTRODUCTION</text>
 <text x="818" y="39" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">DWG / 01</text>
 <path d="M12 52H908" fill="none" stroke="#5283a1" />
-<text x="30" y="135" font-family="Arial, Helvetica, sans-serif" font-size="72" letter-spacing="0" font-weight="700" fill="#e6f5fc">InstaPose</text>
-<text x="32" y="176" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="0" font-weight="400" fill="#e6f5fc">Scene-aware pose recommendation</text>
-<text x="32" y="204" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="0" font-weight="400" fill="#e6f5fc">for photography.</text>
-<g transform="translate(662 57) scale(1.12)">
-<path d="M4 8h13M4 8v13M118 8h-13M118 8v13M4 143h13M4 143v-13M118 143h-13M118 143v-13" fill="none" stroke="#5283a1" />
-<path d="M61 12v128 M9 83h105" fill="none" stroke="#5283a1" stroke-dasharray="2 4" opacity=".65"/>
-<g stroke="#b3edf3" stroke-width="1.7" fill="none" stroke-linecap="round">
-<path d="M64 31 L61 43"/>
-<path d="M61 43 L45 48"/>
-<path d="M45 48 L35 66"/>
-<path d="M35 66 L21 59"/>
-<path d="M61 43 L77 45"/>
-<path d="M77 45 L89 27"/>
-<path d="M89 27 L101 21"/>
-<path d="M45 48 L56 83"/>
-<path d="M77 45 L71 83"/>
-<path d="M56 83 L71 83"/>
-<path d="M56 83 L46 109"/>
-<path d="M46 109 L31 133"/>
-<path d="M71 83 L81 109"/>
-<path d="M81 109 L89 132"/>
-<circle cx="61" cy="43" r="2.3" fill="#07314e"/>
-<circle cx="45" cy="48" r="2.3" fill="#07314e"/>
-<circle cx="35" cy="66" r="2.3" fill="#07314e"/>
-<circle cx="21" cy="59" r="2.3" fill="#07314e"/>
-<circle cx="77" cy="45" r="2.3" fill="#07314e"/>
-<circle cx="89" cy="27" r="2.3" fill="#07314e"/>
-<circle cx="101" cy="21" r="2.3" fill="#07314e"/>
-<circle cx="56" cy="83" r="2.3" fill="#07314e"/>
-<circle cx="71" cy="83" r="2.3" fill="#07314e"/>
-<circle cx="46" cy="109" r="2.3" fill="#07314e"/>
-<circle cx="31" cy="133" r="2.3" fill="#07314e"/>
-<circle cx="81" cy="109" r="2.3" fill="#07314e"/>
-<circle cx="89" cy="132" r="2.3" fill="#07314e"/>
-<circle cx="65" cy="24" r="7"/>
-</g>
-</g>
-<text x="504" y="119" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">POSE</text>
-<text x="504" y="142" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">REFERENCE</text>
-<path d="M505 156h96l39 -26h34" fill="none" stroke="#5283a1" />
+<text x="30" y="124" font-family="Arial, Helvetica, sans-serif" font-size="52" letter-spacing="0" font-weight="700" fill="#e6f5fc">Hi, I'm Innnvoker.</text>
+<text x="32" y="160" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="0" font-weight="400" fill="#e6f5fc">I work on computer vision for photography.</text>
+<text x="32" y="193" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="0" font-weight="400" fill="#e6f5fc">I’m interested in how a camera can help someone find a pose that fits the scene.</text>
+<path d="M746 78h25m-25 0v16m104-16h-25m25 0v16m-104 38v16h25m79-16v16h-25 M787 113h22m-11-11v22" fill="none" stroke="#5283a1" />
+<circle cx="798" cy="113" r="18" fill="none" stroke="#9acbdc" stroke-dasharray="2 3"/>
 </svg>

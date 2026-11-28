@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" width="920" height="192" viewBox="0 0 920 192">
-<title>InstaPose-247k</title>
-<desc>247,201 single-person photographs curated for pose recommendation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="920" height="247" viewBox="0 0 920 247">
+<title>InstaPose</title>
+<desc>Scene-aware pose recommendation from a collection of 247,201 photographs.</desc>
 <defs>
 <pattern id="fine" width="18" height="18" patternUnits="userSpaceOnUse">
 <path d="M18 0H0V18" fill="none" stroke="#257093" stroke-width=".55"/>
@@ -12,13 +12,46 @@
 <rect width="100%" height="100%" fill="#07314e"/>
 <rect width="100%" height="100%" fill="url(#fine)"/>
 <rect width="100%" height="100%" fill="url(#major)"/>
-<rect x="12" y="12" width="896" height="168" fill="none" stroke="#5283a1"/>
-<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">DATA / REFERENCE COLLECTION</text>
+<rect x="12" y="12" width="896" height="223" fill="none" stroke="#5283a1"/>
+<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">FEATURED PROJECT / COMPUTER VISION</text>
 <text x="818" y="39" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">DWG / 02</text>
 <path d="M12 52H908" fill="none" stroke="#5283a1" />
-<text x="30" y="123" font-family="Arial, Helvetica, sans-serif" font-size="58" letter-spacing="0" font-weight="700" fill="#e6f5fc">247,201</text>
-<text x="32" y="156" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="0" font-weight="400" fill="#e6f5fc">single-person photographs</text>
-<path d="M422 72v88" fill="none" stroke="#5283a1" />
-<text x="455" y="113" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="0" font-weight="700" fill="#e6f5fc">InstaPose-247k</text>
-<text x="456" y="147" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="0" font-weight="400" fill="#e6f5fc">Curated from the Instagram Influencer Dataset.</text>
+<text x="30" y="126" font-family="Arial, Helvetica, sans-serif" font-size="57" letter-spacing="0" font-weight="700" fill="#e6f5fc">InstaPose</text>
+<text x="32" y="166" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="0" font-weight="400" fill="#e6f5fc">Given a photo, InstaPose finds varied pose references</text>
+<text x="32" y="193" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="0" font-weight="400" fill="#e6f5fc">from scenes like yours.</text>
+<text x="32" y="223" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">247,201 REFERENCE PHOTOGRAPHS   /   ICCV 2025 WORKSHOPS</text>
+<g transform="translate(673 56) scale(1.15)">
+<path d="M4 8h13M4 8v13M118 8h-13M118 8v13M4 143h13M4 143v-13M118 143h-13M118 143v-13" fill="none" stroke="#5283a1" />
+<path d="M61 12v128 M9 83h105" fill="none" stroke="#5283a1" stroke-dasharray="2 4" opacity=".65"/>
+<g stroke="#b3edf3" stroke-width="1.7" fill="none" stroke-linecap="round">
+<path d="M64 31 L61 43"/>
+<path d="M61 43 L45 48"/>
+<path d="M45 48 L35 66"/>
+<path d="M35 66 L21 59"/>
+<path d="M61 43 L77 45"/>
+<path d="M77 45 L89 27"/>
+<path d="M89 27 L101 21"/>
+<path d="M45 48 L56 83"/>
+<path d="M77 45 L71 83"/>
+<path d="M56 83 L71 83"/>
+<path d="M56 83 L46 109"/>
+<path d="M46 109 L31 133"/>
+<path d="M71 83 L81 109"/>
+<path d="M81 109 L89 132"/>
+<circle cx="61" cy="43" r="2.3" fill="#07314e"/>
+<circle cx="45" cy="48" r="2.3" fill="#07314e"/>
+<circle cx="35" cy="66" r="2.3" fill="#07314e"/>
+<circle cx="21" cy="59" r="2.3" fill="#07314e"/>
+<circle cx="77" cy="45" r="2.3" fill="#07314e"/>
+<circle cx="89" cy="27" r="2.3" fill="#07314e"/>
+<circle cx="101" cy="21" r="2.3" fill="#07314e"/>
+<circle cx="56" cy="83" r="2.3" fill="#07314e"/>
+<circle cx="71" cy="83" r="2.3" fill="#07314e"/>
+<circle cx="46" cy="109" r="2.3" fill="#07314e"/>
+<circle cx="31" cy="133" r="2.3" fill="#07314e"/>
+<circle cx="81" cy="109" r="2.3" fill="#07314e"/>
+<circle cx="89" cy="132" r="2.3" fill="#07314e"/>
+<circle cx="65" cy="24" r="7"/>
+</g>
+</g>
 </svg>
