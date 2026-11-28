@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/profile-blueprint-mobile.svg">
-  <img src="./assets/profile-blueprint.svg" width="100%" alt="Hi, I'm Innnvoker. I work on computer vision for photography. I’m interested in how a camera can help someone find a pose that fits the scene.">
+  <img src="./assets/profile-blueprint.svg" width="100%" alt="Hi, I'm Jesse. I work on computer vision for photography. I’m interested in how a camera can help someone find a pose that fits the scene.">
 </picture>
 
 <a href="https://github.com/Innnvoker/InstaPose-Dataset">
