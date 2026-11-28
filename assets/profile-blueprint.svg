@@ -1,70 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 275" width="920" height="275" role="img">
-<title>简介</title>
-<desc>开源工具与开发记录。项目和近况均为排版示例。</desc>
-<!-- Assembly artwork adapted from beydemirfurkan/awesome-github-profile.
-MIT License
-
-Copyright (c) 2026 Awesome GitHub Profile contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
--->
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="920" height="242" viewBox="0 0 920 242">
+<title>InstaPose</title>
+<desc>Scene-aware pose recommendation for photography.</desc>
 <defs>
-<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-<path d="M20 0H0V20" fill="none" stroke="#3f83a7" stroke-width=".65" opacity=".46"/>
+<pattern id="fine" width="18" height="18" patternUnits="userSpaceOnUse">
+<path d="M18 0H0V18" fill="none" stroke="#257093" stroke-width=".55"/>
 </pattern>
-<pattern id="major" width="100" height="100" patternUnits="userSpaceOnUse">
-<path d="M100 0H0V100" fill="none" stroke="#6badce" stroke-width=".9" opacity=".28"/>
+<pattern id="major" width="90" height="90" patternUnits="userSpaceOnUse">
+<path d="M90 0H0V90" fill="none" stroke="#4883a3" stroke-width=".8"/>
 </pattern>
 </defs>
 <rect width="100%" height="100%" fill="#07314e"/>
-<rect width="100%" height="100%" fill="url(#grid)"/>
+<rect width="100%" height="100%" fill="url(#fine)"/>
 <rect width="100%" height="100%" fill="url(#major)"/>
-<rect x="12" y="12" width="896" height="251" fill="none" stroke="#80b4cc" stroke-width="1"/>
-<text x="30" y="41" fill="#9bd8f2" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="400" letter-spacing="1.2">PROFILE / OVERVIEW</text>
-<text x="817" y="41" fill="#9bd8f2" font-size="13" font-family="Consolas, Menlo, monospace" font-weight="400" letter-spacing="1.2">DWG / 01</text>
-<path d="M12 55 L908 55" fill="none" stroke="#5f9fbd" />
-<text x="30" y="129" fill="#ecf8ff" font-size="51" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="700" letter-spacing="0">开源项目手记</text>
-<text x="32" y="172" fill="#ecf8ff" font-size="23" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="400" letter-spacing="0">这里收录开源工具与开发记录。</text>
-<text x="32" y="207" fill="#9bd8f2" font-size="18" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-weight="400" letter-spacing="0">本页项目与近况为排版示例。</text>
-<g transform="translate(510 49) scale(0.6)">
-  <g  stroke="#dff1fb" fill="none" stroke-width="1.5" stroke-linejoin="round">
-    <g opacity="0.95">
-      <path d="M120 300 L470 300 L560 250 L210 250 Z"/>
-      <path d="M120 300 L120 312 L470 312 L470 300"/>
-      <path d="M470 312 L560 262 L560 250"/>
-    </g>
-    <g opacity="0.85">
-      <path d="M120 240 L470 240 L560 190 L210 190 Z"/>
-      <path d="M120 240 L120 250 L470 250 L470 240"/>
-      <path d="M470 250 L560 200 L560 190"/>
-    </g>
-    <g opacity="0.75">
-      <path d="M120 180 L470 180 L560 130 L210 130 Z"/>
-      <path d="M120 180 L120 190 L470 190 L470 180"/>
-      <path d="M470 190 L560 140 L560 130"/>
-    </g>
-    <g opacity="0.65">
-      <path d="M120 120 L470 120 L560 70 L210 70 Z"/>
-      <path d="M120 120 L120 130 L470 130 L470 120"/>
-      <path d="M470 130 L560 80 L560 70"/>
-    </g>
-    <path d="M300 330V44" stroke-dasharray="10 5 2 5" opacity=".45"/>
+<rect x="12" y="12" width="896" height="218" fill="none" stroke="#5283a1"/>
+<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">RESEARCH / PHOTOGRAPHY</text>
+<text x="818" y="39" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">DWG / 01</text>
+<path d="M12 52H908" fill="none" stroke="#5283a1" />
+<text x="30" y="135" font-family="Arial, Helvetica, sans-serif" font-size="72" letter-spacing="0" font-weight="700" fill="#e6f5fc">InstaPose</text>
+<text x="32" y="176" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="0" font-weight="400" fill="#e6f5fc">Scene-aware pose recommendation</text>
+<text x="32" y="204" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="0" font-weight="400" fill="#e6f5fc">for photography.</text>
+<g transform="translate(662 57) scale(1.12)">
+<path d="M4 8h13M4 8v13M118 8h-13M118 8v13M4 143h13M4 143v-13M118 143h-13M118 143v-13" fill="none" stroke="#5283a1" />
+<path d="M61 12v128 M9 83h105" fill="none" stroke="#5283a1" stroke-dasharray="2 4" opacity=".65"/>
+<g stroke="#b3edf3" stroke-width="1.7" fill="none" stroke-linecap="round">
+<path d="M64 31 L61 43"/>
+<path d="M61 43 L45 48"/>
+<path d="M45 48 L35 66"/>
+<path d="M35 66 L21 59"/>
+<path d="M61 43 L77 45"/>
+<path d="M77 45 L89 27"/>
+<path d="M89 27 L101 21"/>
+<path d="M45 48 L56 83"/>
+<path d="M77 45 L71 83"/>
+<path d="M56 83 L71 83"/>
+<path d="M56 83 L46 109"/>
+<path d="M46 109 L31 133"/>
+<path d="M71 83 L81 109"/>
+<path d="M81 109 L89 132"/>
+<circle cx="61" cy="43" r="2.3" fill="#07314e"/>
+<circle cx="45" cy="48" r="2.3" fill="#07314e"/>
+<circle cx="35" cy="66" r="2.3" fill="#07314e"/>
+<circle cx="21" cy="59" r="2.3" fill="#07314e"/>
+<circle cx="77" cy="45" r="2.3" fill="#07314e"/>
+<circle cx="89" cy="27" r="2.3" fill="#07314e"/>
+<circle cx="101" cy="21" r="2.3" fill="#07314e"/>
+<circle cx="56" cy="83" r="2.3" fill="#07314e"/>
+<circle cx="71" cy="83" r="2.3" fill="#07314e"/>
+<circle cx="46" cy="109" r="2.3" fill="#07314e"/>
+<circle cx="31" cy="133" r="2.3" fill="#07314e"/>
+<circle cx="81" cy="109" r="2.3" fill="#07314e"/>
+<circle cx="89" cy="132" r="2.3" fill="#07314e"/>
+<circle cx="65" cy="24" r="7"/>
 </g>
 </g>
+<text x="504" y="119" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">POSE</text>
+<text x="504" y="142" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">REFERENCE</text>
+<path d="M505 156h96l39 -26h34" fill="none" stroke="#5283a1" />
 </svg>
