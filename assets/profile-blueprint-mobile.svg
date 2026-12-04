@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" width="420" height="242" viewBox="0 0 420 242">
-<title>Research interests</title>
-<desc>I study human–computer interaction. When should AI offer help, and how can people steer what happens next?</desc>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="420" height="268" viewBox="0 0 420 268">
+<title>Hi, I’m Innnvoker.</title>
+<desc>I study human–computer interaction (HCI). I build interactive systems using computer vision (CV), natural language processing (NLP), and agentic workflows.</desc>
 <defs>
 <pattern id="fine" width="18" height="18" patternUnits="userSpaceOnUse">
 <path d="M18 0H0V18" fill="none" stroke="#257093" stroke-width=".55"/>
@@ -12,12 +12,13 @@
 <rect width="100%" height="100%" fill="#07314e"/>
 <rect width="100%" height="100%" fill="url(#fine)"/>
 <rect width="100%" height="100%" fill="url(#major)"/>
-<rect x="12" y="12" width="396" height="218" fill="none" stroke="#5283a1"/>
-<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">PROFILE / RESEARCH</text>
+<rect x="12" y="12" width="396" height="244" fill="none" stroke="#5283a1"/>
+<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">PROFILE / INTRODUCTION</text>
 <text x="318" y="39" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">DWG / 01</text>
 <path d="M12 52H408" fill="none" stroke="#5283a1" />
-<text x="30" y="112" font-family="Arial, Helvetica, sans-serif" font-size="37" letter-spacing="0" font-weight="700" fill="#e6f5fc">Research interests</text>
-<text x="32" y="150" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">I study human–computer interaction.</text>
-<text x="32" y="179" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">When should AI offer help, and how can</text>
-<text x="32" y="204" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">people steer what happens next?</text>
+<text x="30" y="112" font-family="Arial, Helvetica, sans-serif" font-size="37" letter-spacing="0" font-weight="700" fill="#e6f5fc">Hi, I’m Innnvoker.</text>
+<text x="32" y="150" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">I study human–computer interaction (HCI).</text>
+<text x="32" y="179" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">I build interactive systems using computer</text>
+<text x="32" y="204" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">vision (CV), natural language processing</text>
+<text x="32" y="229" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">(NLP), and agentic workflows.</text>
 </svg>

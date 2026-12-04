@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" width="420" height="285" viewBox="0 0 420 285">
-<title>Point and ask</title>
-<desc>How can gestures and language work together when someone asks an AI system for help?</desc>
+<title>InstaPose</title>
+<desc>Scene-aware pose suggestions for photographers.</desc>
 <defs>
 <pattern id="fine" width="18" height="18" patternUnits="userSpaceOnUse">
 <path d="M18 0H0V18" fill="none" stroke="#257093" stroke-width=".55"/>
@@ -13,10 +13,10 @@
 <rect width="100%" height="100%" fill="url(#fine)"/>
 <rect width="100%" height="100%" fill="url(#major)"/>
 <rect x="12" y="12" width="396" height="261" fill="none" stroke="#5283a1"/>
-<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">FEATURED RESEARCH INTEREST</text>
+<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">FEATURED PROJECT</text>
 <text x="318" y="39" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">DWG / 02</text>
 <path d="M12 52H408" fill="none" stroke="#5283a1" />
-<text x="30" y="112" font-family="Arial, Helvetica, sans-serif" font-size="41" letter-spacing="0" font-weight="700" fill="#e6f5fc">Point and ask</text>
+<text x="30" y="112" font-family="Arial, Helvetica, sans-serif" font-size="41" letter-spacing="0" font-weight="700" fill="#e6f5fc">InstaPose</text>
 <g transform="translate(313 57) scale(0.53)">
 <path d="M4 8h13M4 8v13M118 8h-13M118 8v13M4 143h13M4 143v-13M118 143h-13M118 143v-13" fill="none" stroke="#5283a1" />
 <path d="M61 12v128 M9 83h105" fill="none" stroke="#5283a1" stroke-dasharray="2 4" opacity=".65"/>
@@ -51,9 +51,9 @@
 <circle cx="65" cy="24" r="7"/>
 </g>
 </g>
-<text x="32" y="153" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="0" font-weight="400" fill="#e6f5fc">Point to something in an image, then explain</text>
-<text x="32" y="178" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="0" font-weight="400" fill="#e6f5fc">in words what you want to change.</text>
+<text x="32" y="153" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="0" font-weight="400" fill="#e6f5fc">Compare different poses from similar scenes</text>
+<text x="32" y="178" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="0" font-weight="400" fill="#e6f5fc">while you frame a photo.</text>
 <path d="M32 200H388" fill="none" stroke="#5283a1" />
-<text x="32" y="229" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="0" font-weight="700" fill="#e6f5fc">Explore this topic</text>
-<text x="32" y="257" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">MULTIMODAL INTERACTION</text>
+<text x="32" y="229" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="0" font-weight="700" fill="#e6f5fc">Explore the project</text>
+<text x="32" y="257" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">SCENE-AWARE POSE RECOMMENDATION</text>
 </svg>

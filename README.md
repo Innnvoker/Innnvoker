@@ -1,16 +1,20 @@
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/profile-blueprint-mobile.svg">
-  <img src="./assets/profile-blueprint.svg" width="100%" alt="Research interests in human–computer interaction. When should AI offer help, and how can people steer what happens next?">
+  <img src="./assets/profile-blueprint.svg" width="100%" alt="Hi, I’m Innnvoker. I study human–computer interaction (HCI). I build interactive systems using computer vision (CV), natural language processing (NLP), and agentic workflows.">
 </picture>
 
-<a href="#multimodal-interaction">
+<a href="#instapose">
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/project-blueprint-mobile.svg">
-    <img src="./assets/project-blueprint.svg" width="100%" alt="Point and ask. Explore multimodal interaction through pointing and language.">
+    <img src="./assets/project-blueprint.svg" width="100%" alt="InstaPose suggests poses that fit the scene while you frame a photo. Jump to the project overview.">
   </picture>
 </a>
 
 [Multimodal interaction](#multimodal-interaction) · [AI for learning](#ai-for-learning) · [Human–agent interaction](#human-agent-interaction)
+
+### InstaPose
+
+What pose would work here? InstaPose uses the camera view to find photographs taken in similar surroundings. It then selects examples with different poses, giving the photographer a few options to compare while framing the shot. A staircase might suggest sitting on a step or leaning against the railing.
 
 ### Multimodal interaction
 
