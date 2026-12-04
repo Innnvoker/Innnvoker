@@ -1,17 +1,7 @@
-<picture>
-  <source media="(max-width: 640px)" srcset="./assets/profile-blueprint-mobile.svg">
-  <img src="./assets/profile-blueprint.svg" width="100%" alt="Hi, I'm Jesse. I work on computer vision for photography. I’m interested in how a camera can help someone find a pose that fits the scene.">
-</picture>
+## Research interests
 
-<a href="https://github.com/Innnvoker/InstaPose-Dataset">
-<picture>
-  <source media="(max-width: 640px)" srcset="./assets/project-blueprint-mobile.svg">
-  <img src="./assets/project-blueprint.svg" width="100%" alt="InstaPose finds varied pose references from scenes like yours. ICCV 2025 Workshops. Open the project repository.">
-</picture>
-</a>
+I study human-computer interaction (HCI), especially how people decide when to follow an AI suggestion, when to change it, and how to steer what happens next.
 
-[Project repository](https://github.com/Innnvoker/InstaPose-Dataset) · [Workshop paper (PDF)](https://openaccess.thecvf.com/content/ICCV2025W/SAUAFG/papers/Ji_InstaPose_Scene-Aware_Pose_Recommendation_via_Vision_Transformers_and_Diversity-Optimized_Reranking_ICCVW_2025_paper.pdf) · [Request dataset access](https://github.com/Innnvoker/InstaPose-Dataset#request-the-updated-dataset) · [Original dataset](https://sites.google.com/site/sbkimcv/dataset/instagram-influencer-dataset)
-
-### Contribution snake
-
-<img src="./assets/contribution-snake.svg" width="100%" alt="An animated snake moving through my GitHub contribution calendar.">
+- **Multimodal interaction.** I’m interested in how computer vision and natural language processing can work together so people can point to something they see and explain what they want to change.
+- **Adaptive systems and AI for learning.** I explore when feedback helps someone practice a skill and when it helps more to leave room for experimentation.
+- **Human–agent interaction.** I study how people can inspect an agent’s intermediate work, revise a step, and see how that change affects the rest of a workflow.
