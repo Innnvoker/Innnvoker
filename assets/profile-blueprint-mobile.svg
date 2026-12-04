@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" role="img" width="420" height="242" viewBox="0 0 420 242">
-<title>Hi, I’m Innnvoker.</title>
-<desc>I work on computer vision for photography.</desc>
+<title>Research interests</title>
+<desc>I study human–computer interaction. When should AI offer help, and how can people steer what happens next?</desc>
 <defs>
 <pattern id="fine" width="18" height="18" patternUnits="userSpaceOnUse">
 <path d="M18 0H0V18" fill="none" stroke="#257093" stroke-width=".55"/>
@@ -13,11 +13,11 @@
 <rect width="100%" height="100%" fill="url(#fine)"/>
 <rect width="100%" height="100%" fill="url(#major)"/>
 <rect x="12" y="12" width="396" height="218" fill="none" stroke="#5283a1"/>
-<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">PROFILE / INTRODUCTION</text>
+<text x="30" y="39" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">PROFILE / RESEARCH</text>
 <text x="318" y="39" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">DWG / 01</text>
 <path d="M12 52H408" fill="none" stroke="#5283a1" />
-<text x="30" y="112" font-family="Arial, Helvetica, sans-serif" font-size="37" letter-spacing="0" font-weight="700" fill="#e6f5fc">Hi, I'm Innnvoker.</text>
-<text x="32" y="150" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">I work on computer vision for photography.</text>
-<text x="32" y="179" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">I’m interested in how a camera can help</text>
-<text x="32" y="204" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">someone find a pose that fits the scene.</text>
+<text x="30" y="112" font-family="Arial, Helvetica, sans-serif" font-size="37" letter-spacing="0" font-weight="700" fill="#e6f5fc">Research interests</text>
+<text x="32" y="150" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">I study human–computer interaction.</text>
+<text x="32" y="179" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">When should AI offer help, and how can</text>
+<text x="32" y="204" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="0" font-weight="400" fill="#e6f5fc">people steer what happens next?</text>
 </svg>
