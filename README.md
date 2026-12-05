@@ -10,8 +10,6 @@
   </picture>
 </a>
 
-[Multimodal interaction](#multimodal-interaction) · [AI for learning](#ai-for-learning) · [Human–agent interaction](#human-agent-interaction)
-
 ### InstaPose
 
 What pose would work here? InstaPose uses the camera view to find photographs taken in similar surroundings. It then selects examples with different poses, giving the photographer a few options to compare while framing the shot. A staircase might suggest sitting on a step or leaning against the railing.
