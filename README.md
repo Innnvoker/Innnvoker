@@ -3,10 +3,10 @@
   <img src="./assets/profile-blueprint.svg" width="100%" alt="Hi, I’m Innnvoker. I study human–computer interaction (HCI). I build interactive systems using computer vision (CV), natural language processing (NLP), and agentic workflows.">
 </picture>
 
-<a href="#instapose">
+<a href="https://github.com/Innnvoker/InstaPose-Dataset">
   <picture>
     <source media="(max-width: 640px)" srcset="./assets/project-blueprint-mobile.svg">
-    <img src="./assets/project-blueprint.svg" width="100%" alt="InstaPose suggests poses that fit the scene while you frame a photo. Jump to the project overview.">
+    <img src="./assets/project-blueprint.svg" width="100%" alt="InstaPose suggests poses that fit the scene while you frame a photo. Open the dataset repository on GitHub.">
   </picture>
 </a>
 

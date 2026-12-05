@@ -19,7 +19,7 @@
 <text x="30" y="126" font-family="Arial, Helvetica, sans-serif" font-size="57" letter-spacing="0" font-weight="700" fill="#e6f5fc">InstaPose</text>
 <text x="32" y="166" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="0" font-weight="400" fill="#e6f5fc">Compare different poses from similar scenes</text>
 <text x="32" y="193" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="0" font-weight="400" fill="#e6f5fc">while you frame a photo.</text>
-<text x="32" y="223" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">EXPLORE THE PROJECT →</text>
+<text x="32" y="223" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="1.2" font-weight="400" fill="#a1d1e6">VIEW DATASET ON GITHUB →</text>
 <g transform="translate(673 56) scale(1.15)">
 <path d="M4 8h13M4 8v13M118 8h-13M118 8v13M4 143h13M4 143v-13M118 143h-13M118 143v-13" fill="none" stroke="#5283a1" />
 <path d="M61 12v128 M9 83h105" fill="none" stroke="#5283a1" stroke-dasharray="2 4" opacity=".65"/>
